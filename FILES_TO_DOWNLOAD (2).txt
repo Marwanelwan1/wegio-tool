@@ -1,0 +1,179 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                  WEGIO FILES - DOWNLOAD INSTRUCTIONS                       ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+🎯 EASIEST WAY: DOWNLOAD ONE FILE
+
+File: wegio-complete.zip
+├── This ZIP contains ALL 6 files you need
+├── File size: ~21 KB (very small, downloads in seconds)
+└── After downloading:
+    1. Right-click → Extract All (or double-click on Mac/Linux)
+    2. You get the "wegio" folder with all files inside
+    3. Ready to upload to GitHub!
+
+════════════════════════════════════════════════════════════════════════════
+
+ALTERNATIVE: DOWNLOAD FILES INDIVIDUALLY
+
+If you prefer downloading one-by-one:
+
+Root Level Files (download these directly):
+─────────────────────────────────────────
+1. .gitignore (42 bytes)
+2. package.json (306 bytes)
+3. README.md (1.9 KB)
+4. vercel.json (214 bytes)
+
+API Folder Files (create "api" folder, then download):
+──────────────────────────────────────────────────────
+5. api/chat.js (941 bytes)
+
+Public Folder Files (create "public" folder, then download):
+───────────────────────────────────────────────────────────
+6. public/index.html (65 KB)
+
+════════════════════════════════════════════════════════════════════════════
+
+📥 STEP-BY-STEP DOWNLOAD INSTRUCTIONS
+
+STEP 1: Download wegio-complete.zip
+───────────────────────────────────
+1. Find "wegio-complete.zip" in the download list
+2. Click to download it
+3. Wait for download to complete (~5 seconds)
+4. Save to your Downloads folder (or anywhere)
+
+STEP 2: Extract the ZIP File
+─────────────────────────────
+Windows:
+  1. Go to your Downloads folder
+  2. Right-click "wegio-complete.zip"
+  3. Click "Extract All..."
+  4. Click "Extract"
+  5. A "wegio" folder appears
+
+Mac:
+  1. Go to your Downloads folder
+  2. Double-click "wegio-complete.zip"
+  3. Automatically extracts to "wegio" folder
+
+Linux:
+  1. Go to your Downloads folder
+  2. Right-click "wegio-complete.zip"
+  3. Click "Extract Here"
+  4. A "wegio" folder appears
+
+STEP 3: You Now Have the wegio Folder!
+──────────────────────────────────────
+Your folder structure should look like:
+
+wegio/
+├── .gitignore              ✅
+├── package.json            ✅
+├── README.md               ✅
+├── vercel.json             ✅
+├── api/
+│   └── chat.js             ✅
+└── public/
+    └── index.html          ✅
+
+STEP 4: Upload to GitHub
+────────────────────────
+1. Go to https://github.com/new
+2. Create a repository named "wegio"
+3. Click "uploading an existing file"
+4. Drag all 6 files into the upload area
+5. Commit changes
+6. Done!
+
+════════════════════════════════════════════════════════════════════════════
+
+🆘 IF ZIP DOWNLOAD FAILS:
+
+Try these alternatives:
+
+OPTION A: Copy Files Directly
+─────────────────────────────
+If zip won't download:
+
+1. Look for "index.html" in the download list
+2. Download it separately
+3. Look for "chat.js" in the download list
+4. Download it separately
+5. Download other files one-by-one
+6. Manually create folder structure:
+   - Create folder "api"
+   - Put chat.js inside
+   - Create folder "public"
+   - Put index.html inside
+   - Put other files at root level
+
+OPTION B: Use GitHub Upload Directly
+────────────────────────────────────
+1. Go to https://github.com/new
+2. Create repository "wegio"
+3. In GitHub, click "Add file" → "Upload files"
+4. Download each file and upload directly to GitHub
+5. GitHub creates folders automatically
+
+OPTION C: Contact Support
+──────────────────────────
+If files still won't download:
+- Check your internet connection
+- Try a different browser
+- Try downloading on a different device
+- Check if anti-virus is blocking downloads
+
+════════════════════════════════════════════════════════════════════════════
+
+📋 FILE CHECKLIST
+
+After extraction, you should have:
+
+□ wegio/.gitignore                 (42 bytes)
+□ wegio/package.json              (306 bytes)
+□ wegio/README.md                 (1.9 KB)
+□ wegio/vercel.json               (214 bytes)
+□ wegio/api/chat.js               (941 bytes)
+□ wegio/public/index.html         (65 KB)
+
+If all 6 are there, you're ready to upload to GitHub! ✅
+
+════════════════════════════════════════════════════════════════════════════
+
+💡 WHAT EACH FILE DOES:
+
+.gitignore
+  └─ Tells Git which files to ignore (node_modules, secrets)
+
+package.json
+  └─ Node.js configuration for Vercel
+
+vercel.json
+  └─ Vercel deployment configuration
+
+README.md
+  └─ Project documentation
+
+api/chat.js
+  └─ Serverless API that calls Claude AI (keep secret!)
+
+public/index.html
+  └─ Main Wegio application (the website users see)
+
+════════════════════════════════════════════════════════════════════════════
+
+✅ READY TO PROCEED?
+
+Once you have all 6 files in the wegio/ folder:
+
+1. Go to https://github.com/new
+2. Create repository "wegio"
+3. Upload all files
+4. Go to https://vercel.com
+5. Import GitHub repo
+6. Add ANTHROPIC_API_KEY environment variable
+7. Deploy!
+
+═════════════════════════════════════════════════════════════════════════════

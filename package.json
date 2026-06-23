@@ -1,0 +1,13 @@
+{
+  "name": "wegio",
+  "version": "1.0.0",
+  "description": "Wegio - GDS Flight Assistant",
+  "main": "api/chat.js",
+  "scripts": {
+    "start": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "keywords": ["gds", "travel", "flights", "sabre", "galileo"],
+  "author": "Wego Travel",
+  "license": "MIT"
+}
